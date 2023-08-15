@@ -15,7 +15,7 @@ snap install openthread-border-router
 ```bash
 $ sudo snap get openthread-border-router
 Key        Value
-infra-if   eno1
+infra-if   wlan0
 radio-url  spinel+hdlc+uart:///dev/ttyACM0
 thread-if  wpan0
 
