@@ -5,7 +5,7 @@
 
 - nRF52840 dongle (B) with the Thread lighting app running on it
 
-## Install and configure OTBR Snap
+## Install and configure OTBR snap
 1. Build and install the snap
 
 See [README#snap-build-and-installation](https://github.com/canonical/openthread-border-router-snap#snap-build-and-installation)
@@ -30,7 +30,7 @@ snap start openthread-border-router
 
 Follow the logs with `snap logs -f openthread-border-router`.
 
-## Forming the OTBR Network:
+## Form the OTBR Network
 
 Use the CTL tool to initialize the Thread network:
 ```bash
@@ -60,7 +60,7 @@ Done
 ```
 The hex number `0e08...f7f8` is the Thread network credential operational dataset, truncated here for readability. We need this later for the pairing via Chip Tool.
 
-2. Install and setup the chip-tool snap:
+2. Install and configure the Chip Tool snap
 ```bash
 sudo snap install chip-tool
 # Connect the avahi-observe interface to allow DNS-SD based discovery
@@ -69,7 +69,7 @@ sudo snap connect chip-tool:avahi-observe
 sudo snap connect chip-tool:bluez
 ```
 
-3. Discovering and pairing the Thread lighting device into the OTBR network over Bluetooth LE:
+3. Pair the Thread device over Bluetooth LE
 ```bash
 sudo chip-tool pairing ble-thread 110 hex:0e08...f7f8 20202021 3840
 ```
@@ -79,7 +79,7 @@ where:
 - `20202021` is the PIN code set on the app.
 - `3840` is the discriminator ID.
 
-## Controlling the Thread lighting device
+## Control the device
 Toggle the device on or off using the following command:
 ```bash
 sudo chip-tool onoff toggle 110 1
