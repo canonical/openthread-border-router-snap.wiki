@@ -5,11 +5,10 @@
 
 - nRF52840 dongle (B) with the Thread lighting app running on it
 
-## Installation and setup of OTBR Snap:
-1. Install the OpenThread Border Router (OTBR) snap:
-```bash
-snap install openthread-border-router
-```
+## Install and configure OTBR Snap
+1. Build and install the snap
+
+See [README#snap-build-and-installation](https://github.com/canonical/openthread-border-router-snap#snap-build-and-installation)
 
 2. Configure the snap by updating the following settings based on your system:
 ```bash
@@ -22,14 +21,18 @@ thread-if  wpan0
 $ sudo snap set openthread-border-router infra-if=eno1
 ```
 
-3. Start the OTBR snap:
+3. Connect the RCP dongle (A) to a USB port
+
+4. Start the OTBR snap:
 ```bash
 snap start openthread-border-router
 ```
 
+Follow the logs with `snap logs -f openthread-border-router`.
+
 ## Forming the OTBR Network:
-1. Connect the RCP dongle (A) to a USB port
-2. Use the CTL tool to initialize the Thread network:
+
+Use the CTL tool to initialize the Thread network:
 ```bash
 sudo openthread-border-router.ot-ctl
 > dataset init new
@@ -41,8 +44,9 @@ Done
 > thread start
 Done
 ```
-Alternatively, these steps could also be performed in the GUI at [https://localhost](https://localhost). 
-Please refer to the instructions [here](https://openthread.io/guides/border-router/web-gui.md) to configure and form, join, or check the status of a Thread network using GUI.
+
+Alternatively, these steps could be performed with the GUI at [https://localhost](https://localhost). 
+Please refer to the instructions [here](https://openthread.io/guides/border-router/web-gui.md) to configure and form, join, or check the status of a Thread network using the GUI.
 
 ## Discovering and pairing the Thread lighting device into the OTBR network
 Make sure the Thread lighting app is running on dongle (B). Flashing and running the Thread lighting app on the device is beyond the scope of this guide. 
@@ -50,11 +54,11 @@ Please refer to [here](https://github.com/project-chip/connectedhomeip/tree/mast
 
 1. Obtaining the OTBR operational dataset (OTBR network's credentials):
 ```bash
-sudo openthread-border-router.ot-ctl
-> dataset active -x
+$ sudo openthread-border-router.ot-ctl dataset active -x
 0e08...f7f8
 Done
 ```
+The hex number `0e08...f7f8` is the Thread network credential operational dataset, truncated here for readability. We need this later for the pairing via Chip Tool.
 
 2. Install and setup the chip-tool snap:
 ```bash
@@ -90,7 +94,7 @@ where:
 Upon successful execution, the green LED on the dongle (B) will turn on or off. 
 Additionally, two connected Thread nodes (one leader and one child) on the OpenThread GUI could be observed.
 
-## Reference
+## References
 
 - https://developers.home.google.com/matter/vendors/nordic-semiconductor
 - https://github.com/project-chip/connectedhomeip/tree/master/examples/lighting-app/nrfconnect
