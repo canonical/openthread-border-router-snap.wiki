@@ -8,31 +8,20 @@ Flashing and running the Thread lighting app on the device is beyond the scope o
 Please refer to [here](https://github.com/project-chip/connectedhomeip/tree/master/examples/lighting-app/nrfconnect). 
 
 ## Install and configure the OTBR snap
-1. Build and install the snap
+1. Build, install, and configure the snap
 
-See [README#snap-build-and-installation](https://github.com/canonical/openthread-border-router-snap#snap-build-and-installation)
+Refer to the [README](https://github.com/canonical/openthread-border-router-snap#snap-build-and-installation)
 
-2. Configure the snap by updating the following settings based on your system:
-```bash
-$ sudo snap get openthread-border-router
-Key        Value
-infra-if   wlan0
-radio-url  spinel+hdlc+uart:///dev/ttyACM0
-thread-if  wpan0
+2. Connect the RCP dongle (A) to a USB port
 
-$ sudo snap set openthread-border-router infra-if=eno1
-```
-
-3. Connect the RCP dongle (A) to a USB port
-
-4. Start the OTBR snap:
+3. Start the OTBR snap:
 ```bash
 snap start openthread-border-router
 ```
 
 Follow the logs with `snap logs -f openthread-border-router`.
 
-## Form the OTBR Network
+## Form the Thread network
 
 Use the CTL tool to initialize the Thread network:
 ```bash
