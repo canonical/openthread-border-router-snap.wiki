@@ -50,11 +50,10 @@ Done
 Alternatively, these steps could be performed with the GUI at [https://localhost](https://localhost). 
 Please refer to the instructions [here](https://openthread.io/guides/border-router/web-gui.md) to configure and form, join, or check the status of a Thread network using the GUI.
 
-## Discovering and pairing the Thread lighting device into the OTBR network
-Make sure the Thread lighting app is running on dongle (B). Flashing and running the Thread lighting app on the device is beyond the scope of this guide. 
-Please refer to [here](https://github.com/project-chip/connectedhomeip/tree/master/examples/lighting-app/nrfconnect). 
+## Pairing the Thread lighting device
+1. Make sure that the Thread lighting app is running on dongle (B) and the device is in BLE advertisement mode
 
-1. Obtaining the OTBR operational dataset (OTBR network's credentials):
+2. Obtain the OTBR operational dataset (OTBR network's credentials):
 ```bash
 $ sudo openthread-border-router.ot-ctl dataset active -x
 0e08...f7f8
@@ -62,7 +61,7 @@ Done
 ```
 The hex number `0e08...f7f8` is the Thread network credential operational dataset, truncated here for readability. We need this later for the pairing via Chip Tool.
 
-2. Install and configure the Chip Tool snap
+3. Install and configure the Chip Tool snap
 ```bash
 sudo snap install chip-tool
 # Connect the avahi-observe interface to allow DNS-SD based discovery
@@ -71,7 +70,7 @@ sudo snap connect chip-tool:avahi-observe
 sudo snap connect chip-tool:bluez
 ```
 
-3. Pair the Thread device over Bluetooth LE
+4. Pair the Thread device over Bluetooth LE
 ```bash
 sudo chip-tool pairing ble-thread 110 hex:0e08...f7f8 20202021 3840
 ```
