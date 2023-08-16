@@ -1,11 +1,13 @@
-## Setup environment:
+## Setup the environment
 - Ubuntu Desktop 23.04
 
 - nRF52840 dongle (A) with RCP firmware as an RCP
 
-- nRF52840 dongle (B) with the Thread lighting app running on it
+- nRF52840 dongle (B) with the Thread lighting app running on it.
+Flashing and running the Thread lighting app on the device is beyond the scope of this guide. 
+Please refer to [here](https://github.com/project-chip/connectedhomeip/tree/master/examples/lighting-app/nrfconnect). 
 
-## Install and configure OTBR snap
+## Install and configure the OTBR snap
 1. Build and install the snap
 
 See [README#snap-build-and-installation](https://github.com/canonical/openthread-border-router-snap#snap-build-and-installation)
