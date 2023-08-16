@@ -21,7 +21,7 @@ snap start openthread-border-router
 
 Follow the logs with `snap logs -f openthread-border-router`.
 
-## Form the Thread network
+## Form a Thread network
 
 Use the CTL tool to initialize the Thread network:
 ```bash
@@ -39,7 +39,7 @@ Done
 Alternatively, these steps could be performed with the GUI at [https://localhost](https://localhost). 
 Please refer to the instructions [here](https://openthread.io/guides/border-router/web-gui.md) to configure and form, join, or check the status of a Thread network using the GUI.
 
-## Pairing the Thread lighting device
+## Pair the Thread lighting device
 1. Make sure that the Thread lighting app is running on dongle (B) and the device is in BLE advertisement mode
 
 2. Obtain the OTBR operational dataset (OTBR network's credentials):
