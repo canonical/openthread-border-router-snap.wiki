@@ -8,9 +8,7 @@ Flashing and running the Thread lighting app on the device is beyond the scope o
 Please refer to [here](https://github.com/project-chip/connectedhomeip/tree/master/examples/lighting-app/nrfconnect). 
 
 ## Install and configure the OTBR snap
-1. Build, install, and configure the snap
-
-Refer to the [README](https://github.com/canonical/openthread-border-router-snap#snap-build-and-installation)
+1. [Build, install, and configure the snap](https://github.com/canonical/openthread-border-router-snap#snap-build-and-installation)
 
 2. Connect the RCP dongle (A) to a USB port
 
@@ -35,6 +33,7 @@ Done
 > thread start
 Done
 ```
+Or chained together in a single command: `sudo openthread-border-router.ot-ctl dataset init new && sudo openthread-border-router.ot-ctl dataset commit active && sudo openthread-border-router.ot-ctl ifconfig up && sudo openthread-border-router.ot-ctl thread start`
 
 Alternatively, these steps could be performed with the GUI at [https://localhost](https://localhost). 
 Please refer to the instructions [here](https://openthread.io/guides/border-router/web-gui.md) to configure and form, join, or check the status of a Thread network using the GUI.
@@ -45,29 +44,26 @@ Please refer to the instructions [here](https://openthread.io/guides/border-rout
 2. Obtain the OTBR operational dataset (OTBR network's credentials):
 ```bash
 $ sudo openthread-border-router.ot-ctl dataset active -x
-0e08...f7f8
+0e080000000000010000000300001935060004001fffe00208cc7d9beecee8f6130708fdc0ab47f9451616051026ea0f49b3fbf3b7c21dbfbc57797cd9030f4f70656e5468726561642d666561360102fea604102f598bd256e2400f88c7695d025fce340c0402a0f7f8
 Done
 ```
-The hex number `0e08...f7f8` is the Thread network credential operational dataset, truncated here for readability. We need this later for the pairing via Chip Tool.
+The printed hex number is the Thread network credential operational dataset. We need this later for the pairing via Chip Tool.
 
-3. Install and configure the Chip Tool snap
-```bash
-sudo snap install chip-tool
-# Connect the avahi-observe interface to allow DNS-SD based discovery
-sudo snap connect chip-tool:avahi-observe
-# Connect the bluez interface for device discovery over Bluetooth Low Energy (BLE)
-sudo snap connect chip-tool:bluez
-```
+3. Install and configure the [Chip Tool snap](https://snapcraft.io/chip-tool)
 
 4. Pair the Thread device over Bluetooth LE
 ```bash
-sudo chip-tool pairing ble-thread 110 hex:0e08...f7f8 20202021 3840
+sudo chip-tool pairing ble-thread 110 hex:<0e08...> 20202021 3840
 ```
 where:
 - `110` is the assigned node ID for the app.
-- `0e08...f7f8` is the truncated Thread network credential operational dataset for readability.
+- `<0e08...>` is the Thread network credential operational dataset, truncated for readability.
 - `20202021` is the PIN code set on the app.
 - `3840` is the discriminator ID.
+
+On the OTBR GUI, under the Topology tab, you can now see the two connected Thread nodes:
+![image](https://github.com/canonical/openthread-border-router-snap/assets/11150423/1ef42a09-1cad-4241-bcf3-589aea016f0c)
+
 
 ## Control the device
 Toggle the device on or off using the following command:
@@ -82,7 +78,6 @@ where:
 -   `1` is the endpoint of the configured device
 
 Upon successful execution, the green LED on the dongle (B) will turn on or off. 
-Additionally, two connected Thread nodes (one leader and one child) on the OpenThread GUI could be observed.
 
 ## References
 
