@@ -39,7 +39,7 @@ Please refer to the instructions [here](https://openthread.io/guides/border-rout
 ```bash
 sudo openthread-border-router.ot-ctl dataset active -x
 ```
-The output is a long hex number, which is the Thread network credential operational dataset. We need this later on for pairing the Thread device via Chip Tool.
+The output of [this command](https://openthread.io/reference/cli/commands#dataset_active) is the Thread network's Active Operational Dataset values encoded in hex. We need this later on for pairing the Thread device via Chip Tool.
 
 3. Install and configure the [Chip Tool snap](https://snapcraft.io/chip-tool):
 ```
@@ -55,11 +55,11 @@ sudo snap connect chip-tool:bluez
 
 4. Pair the Thread device over Bluetooth LE
 ```bash
-sudo chip-tool pairing ble-thread 110 hex:<0e08...> 20202021 3840
+sudo chip-tool pairing ble-thread 110 hex:<active-dataset> 20202021 3840
 ```
 where:
 - `110` is the assigned node ID for the app.
-- `<0e08...>` is the Thread network credential operational dataset, truncated for readability.
+- `<active-dataset>` is the Thread network's Active Operational Dataset in hex, taken using the `ot-ctl` command before.
 - `20202021` is the PIN code set on the app.
 - `3840` is the discriminator ID.
 
