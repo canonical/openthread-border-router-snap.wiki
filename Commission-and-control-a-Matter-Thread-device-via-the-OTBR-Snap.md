@@ -41,7 +41,17 @@ sudo openthread-border-router.ot-ctl dataset active -x
 ```
 The output is a long hex number, which is the Thread network credential operational dataset. We need this later on for pairing the Thread device via Chip Tool.
 
-3. Install and configure the [Chip Tool snap](https://snapcraft.io/chip-tool)
+3. Install and configure the [Chip Tool snap](https://snapcraft.io/chip-tool):
+```
+# Install the latest stable version
+sudo snap install chip-tool
+
+# Connect the avahi-observe interface to allow DNS-SD based discovery:
+sudo snap connect chip-tool:avahi-observe
+
+# Connect the bluez interface for device discovery over Bluetooth Low Energy (BLE):
+sudo snap connect chip-tool:bluez
+```
 
 4. Pair the Thread device over Bluetooth LE
 ```bash
