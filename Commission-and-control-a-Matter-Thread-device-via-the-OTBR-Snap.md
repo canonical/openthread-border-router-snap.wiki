@@ -23,21 +23,9 @@ Follow the logs with `snap logs -f openthread-border-router`.
 
 Use the CTL tool to initialize the Thread network:
 ```bash
-sudo openthread-border-router.ot-ctl
-> dataset init new
-Done
-> dataset commit active
-Done
-> ifconfig up
-Done
-> thread start
-Done
-```
-Those can be chained together in a single command: 
-```
-sudo openthread-border-router.ot-ctl dataset init new && \
-sudo openthread-border-router.ot-ctl dataset commit active && \
-sudo openthread-border-router.ot-ctl ifconfig up && \
+sudo openthread-border-router.ot-ctl dataset init new
+sudo openthread-border-router.ot-ctl dataset commit active
+sudo openthread-border-router.ot-ctl ifconfig up
 sudo openthread-border-router.ot-ctl thread start
 ```
 
@@ -49,11 +37,9 @@ Please refer to the instructions [here](https://openthread.io/guides/border-rout
 
 2. Obtain the OTBR operational dataset (OTBR network's credentials):
 ```bash
-$ sudo openthread-border-router.ot-ctl dataset active -x
-0e080000000000010000000300001935060004001fffe00208cc7d9beecee8f6130708fdc0ab47f9451616051026ea0f49b3fbf3b7c21dbfbc57797cd9030f4f70656e5468726561642d666561360102fea604102f598bd256e2400f88c7695d025fce340c0402a0f7f8
-Done
+sudo openthread-border-router.ot-ctl dataset active -x
 ```
-The printed hex number is the Thread network credential operational dataset. We need this later for the pairing via Chip Tool.
+The output is a long hex number, which is the Thread network credential operational dataset. We need this later on for pairing the Thread device via Chip Tool.
 
 3. Install and configure the [Chip Tool snap](https://snapcraft.io/chip-tool)
 
