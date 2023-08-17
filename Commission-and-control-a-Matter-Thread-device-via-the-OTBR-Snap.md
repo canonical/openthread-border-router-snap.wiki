@@ -17,7 +17,7 @@ Please refer to [here](https://github.com/project-chip/connectedhomeip/tree/mast
 sudo snap start openthread-border-router
 ```
 
-Follow the logs with `snap logs -f openthread-border-router`.
+Follow the logs with: `sudo snap logs -f openthread-border-router`
 
 ## Form a Thread network
 
