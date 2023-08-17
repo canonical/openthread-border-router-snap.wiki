@@ -14,7 +14,7 @@ Please refer to [here](https://github.com/project-chip/connectedhomeip/tree/mast
 
 3. Start the OTBR snap:
 ```bash
-snap start openthread-border-router
+sudo snap start openthread-border-router
 ```
 
 Follow the logs with `snap logs -f openthread-border-router`.
