@@ -33,7 +33,13 @@ Done
 > thread start
 Done
 ```
-Or chained together in a single command: `sudo openthread-border-router.ot-ctl dataset init new && sudo openthread-border-router.ot-ctl dataset commit active && sudo openthread-border-router.ot-ctl ifconfig up && sudo openthread-border-router.ot-ctl thread start`
+Those can be chained together in a single command: 
+```
+sudo openthread-border-router.ot-ctl dataset init new && \
+sudo openthread-border-router.ot-ctl dataset commit active && \
+sudo openthread-border-router.ot-ctl ifconfig up && \
+sudo openthread-border-router.ot-ctl thread start
+```
 
 Alternatively, these steps could be performed with the GUI at [https://localhost](https://localhost). 
 Please refer to the instructions [here](https://openthread.io/guides/border-router/web-gui.md) to configure and form, join, or check the status of a Thread network using the GUI.
