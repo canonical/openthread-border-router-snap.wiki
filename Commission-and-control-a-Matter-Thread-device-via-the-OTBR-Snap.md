@@ -64,7 +64,7 @@ where:
 - `3840` is the discriminator ID.
 
 On the OTBR GUI, under the Topology tab, you can now see the two connected Thread nodes:
-![image](https://github.com/canonical/openthread-border-router-snap/assets/11150423/1ef42a09-1cad-4241-bcf3-589aea016f0c)
+![image](https://github.com/canonical/openthread-border-router-snap/assets/11150423/e5afe539-aac0-465e-ac4e-1a2bc34cf7fa)
 
 
 ## Control the device
