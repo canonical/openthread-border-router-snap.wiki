@@ -1,5 +1,3 @@
-# Setup OpenThread Border Router with nRF52840 Dongle
-
 This guide will help you set up and configure OTBR with Nordic nRF52840 Dongle. 
 For additional information and troubleshooting, please refer to the provided references.
 
