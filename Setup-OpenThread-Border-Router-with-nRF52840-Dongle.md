@@ -86,7 +86,7 @@ to:
 
 ### References:
 - [Build and flash Nordic Semiconductor nRF52840](https://github.com/openthread/openthread/blob/main/src/posix/README.md#nordic-semiconductor-nrf52840)
-- [Configuring OpenThread Radio Co-processor on nRF52840 Dongle](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/1.9.99-dev1/matter/openthread_rcp_nrf_dongle.html)
+- [Configuring OpenThread Radio Co-processor on nRF52840 Dongle](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/1.9.99-dev1/matter/openthread_rcp_nrf_dongle.html)
 - [Commission and control a Matter Thread device via the OTBR Snap](https://github.com/canonical/openthread-border-router-snap/wiki/Commission-and-control-a-Matter-Thread-device-via-the-OTBR-Snap)
 - [Mass Storage Device known issue](https://github.com/openthread/ot-nrf528xx/blob/main/src/nrf52840/README.md#mass-storage-device-known-issue)
 - [pip version issue](https://github.com/crownstone/bluenet/issues/81#issuecomment-561257090)
