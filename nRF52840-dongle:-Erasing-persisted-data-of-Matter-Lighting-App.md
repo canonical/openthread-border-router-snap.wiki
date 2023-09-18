@@ -3,13 +3,15 @@ A factory reset of the dongle clears the storage (but not the flash memory). Onc
 To perform the factory reset:
 1. Start the application by opening a serial console
 
-This can be done with Minisim
+This can be done with Minisim.
 
 2. Press and hold the large white button
 
+![nRF52840-Dongle-rev2-prod page](https://github.com/canonical/openthread-border-router-snap/assets/11150423/fdfd197b-cdd3-4b3f-abcc-a6e1bfb1c01d)
+
 The white button is labeled as "SW1". This is the only user programmable button on the dongle.  
 Continue pressing for 3 seconds after seeing "Release button within 3000ms to cancel" in the logs.  
-During this period, a blue LED will flash 4 times.
+During this period, the "LD2" LED 4 times, in blue color.
 
 This is shown in the following video:
 
