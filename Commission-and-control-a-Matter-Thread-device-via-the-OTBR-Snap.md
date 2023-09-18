@@ -8,7 +8,7 @@ Flashing and running the Thread lighting app on the device is beyond the scope o
 Please refer to [here](https://github.com/project-chip/connectedhomeip/tree/master/examples/lighting-app/nrfconnect). 
 
 ## Install and configure the OTBR snap
-1. [Build, install, and configure the snap](https://github.com/canonical/openthread-border-router-snap#snap-build-and-installation)
+1. [Install and configure the snap](https://github.com/canonical/openthread-border-router-snap#snap-build-and-installation)
 
 2. Connect the RCP dongle (A) to a USB port
 
