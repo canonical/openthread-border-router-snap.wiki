@@ -11,7 +11,7 @@ This can be done with Minisim.
 
 The white button is labeled as "SW1". This is the only user programmable button on the dongle.  
 Continue pressing for 3 seconds after seeing "Release button within 3000ms to cancel" in the logs.  
-During this period, the "LD2" LED 4 times, in blue color.
+During this period, the "LD2" LED blinks 4 times, in blue color.
 
 This is shown in the following video:
 
