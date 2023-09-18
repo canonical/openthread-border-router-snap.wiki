@@ -12,9 +12,7 @@ During this period, a blue LED will flash 4 times.
 
 This is shown in the following video:
 
-
-https://github.com/canonical/openthread-border-router-snap/assets/11150423/79dcc93b-cb2b-4b37-a9ef-abd461fc7a9d
-
+https://github.com/canonical/openthread-border-router-snap/assets/11150423/8da50299-071b-49f5-a560-8b486010bd1b
 
 Snippets of relevant logs displayed on the serial console:
 ```
