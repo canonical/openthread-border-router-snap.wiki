@@ -1,4 +1,4 @@
-A factory reset of the dongle clears the storage (but not the flash memory). Once done, the Matter application is restarted and placed into BLE discovery mode.
+The factory reset of the **Nordic Semiconductor nRF52840 Dongle** clears the storage, but not the flash memory. Once done, the Matter application is restarted and placed into BLE discovery mode.
 
 To perform the factory reset:
 1. Start the application by opening a serial console
@@ -8,6 +8,8 @@ This can be done with Minisim.
 2. Press and hold the large white button
 
 ![nRF52840-Dongle-rev2-prod page](https://github.com/canonical/openthread-border-router-snap/assets/11150423/fdfd197b-cdd3-4b3f-abcc-a6e1bfb1c01d)
+
+(Original image from [nRF52840 product page](https://www.nordicsemi.com/Products/Development-hardware/nrf52840-dongle))
 
 The white button is labeled as "SW1". This is the only user programmable button on the dongle.  
 Continue pressing for 3 seconds after seeing "Release button within 3000ms to cancel" in the logs.  
