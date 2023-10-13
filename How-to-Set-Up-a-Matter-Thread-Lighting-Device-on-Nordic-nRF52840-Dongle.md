@@ -74,8 +74,9 @@ The output `zephyr.hex` file will be available at: `~/connectedhomeip/examples/l
 Refer to the "Programming the nRF52840 Dongle" section in [nRF Connect Programmer](https://infocenter.nordicsemi.com/index.jsp?topic=%2Fug_nc_programmer%2FUG%2Fnrf_connect_programmer%2Fncp_introduction.html) 
 guide to flash the firmware on the dongle.
 
-If you encounter the issue "Could not properly detect an unknown device. Please make sure you have nrf-udev installed," 
-then install nrf-udev from [here](https://github.com/NordicSemiconductor/nrf-udev).
+> **Note**
+> If you encounter the issue "Could not properly detect an unknown device. Please make sure you have nrf-udev installed", 
+install nrf-udev from [here](https://github.com/NordicSemiconductor/nrf-udev).
 
 Upon successful flashing, logs will display:
 ```bash
