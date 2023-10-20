@@ -1,6 +1,4 @@
-This guide will walk you through the process of building, running, and controlling a Matter Thread lighting application over a Thread network. 
-
-Here are step-by-step instructions:
+This guide will walk you through building, running, and controlling the [Matter Lighting App example](https://github.com/project-chip/connectedhomeip/tree/6b01cb977127eb8547ce66d5b627061dc2dd6c90/examples/lighting-app/linux) with Thread networking on Ubuntu.
 
 #### Tested Hardware
 - Machine A
@@ -26,6 +24,9 @@ Here are step-by-step instructions:
 - RCP firmware: [`00ac6cd`](https://github.com/openthread/ot-nrf528xx/tree/00ac6cd0137a4f09288b455bf8d7aa72d74062d1)
 with openthread submodule commit [`9af0bfa`](https://github.com/openthread/openthread/tree/9af0bfa60e373d81a5576b298d6664045870a375)
 (API version: [6](https://github.com/openthread/openthread/blob/9af0bfa60e373d81a5576b298d6664045870a375/src/lib/spinel/spinel.h#L420))
+
+
+Step-by-step instructions:
 
 #### 1. Form a Thread Network on Machine A
 On Machine A, following the guide to [install and configure the OTBR snap](https://github.com/canonical/openthread-border-router-snap/wiki/Commission-and-control-a-Matter-Thread-device-via-the-OTBR-Snap#install-and-configure-the-otbr-snap) 
