@@ -57,6 +57,8 @@ Install missing packages with the following commands:
  pip3 install -U --no-dependencies nrfutil
 ```
 
+Note that there are additional incompatibility issues with Python 3.11. Refer [here](https://github.com/koenvervloesem/openhaystack-zephyr/issues/5)
+
 ##### Unexpected Executed OP_CODE error
 
 If you encounter an error during flashing, such as:
