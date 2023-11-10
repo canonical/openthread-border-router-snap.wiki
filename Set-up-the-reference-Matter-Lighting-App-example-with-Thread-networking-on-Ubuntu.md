@@ -38,7 +38,8 @@ The lighting app communicates with OTBR agent via the dbus message bus. This is 
 Follow these steps to run OTBR agent:
 
 1. Install and configure OTBR snap by referring [here](https://github.com/canonical/openthread-border-router-snap#readme)
-2. Plug the nRF52840 dongle with the OTBR firmware. This is the same firmware used on the dongle connected to machine B. Please refer to [here](https://github.com/canonical/openthread-border-router-snap/wiki/Setup-OpenThread-Border-Router-with-nRF52840-Dongle#build-and-flash-rcp-firmware-on-nrf52480-dongle) for building and flashing the OpenThread RCP firmware on it.
+2. Plug the nRF52840 dongle with the OTBR firmware. For details on setting up the OpenThread RCP, 
+please refer [here](https://github.com/canonical/openthread-border-router-snap/wiki/Setup-OpenThread-Border-Router-with-nRF52840-Dongle#build-and-flash-rcp-firmware-on-nrf52480-dongle).
 3. Start only the OTBR agent (the GUI is not required):
 ```bash
 sudo snap start openthread-border-router.otbr-agent
@@ -72,11 +73,9 @@ ninja -C out/debug
 ./out/debug/chip-lighting-app --thread
 ```
 #### 3. Form a Thread Network on Machine B
-On Machine B, following the guide to [install and configure the OTBR snap](https://github.com/canonical/openthread-border-router-snap/wiki/Commission-and-control-a-Matter-Thread-device-via-the-OTBR-Snap#install-and-configure-the-otbr-snap) 
-and [form a Thread network](https://github.com/canonical/openthread-border-router-snap/wiki/Commission-and-control-a-Matter-Thread-device-via-the-OTBR-Snap#form-a-thread-network) 
-using the nRF52840 Dongle as the RCP. For details on setting up the OpenThread RCP, 
-please refer [here](https://github.com/canonical/openthread-border-router-snap/wiki/Setup-OpenThread-Border-Router-with-nRF52840-Dongle#build-and-flash-rcp-firmware-on-nrf52480-dongle).
-
+1. Install and configure OTBR snap by referring [here](https://github.com/canonical/openthread-border-router-snap#readme)
+2. Plug the nRF52840 dongle with the OTBR firmware. This is the same firmware used on the dongle connected to machine A
+3. [Start the OTBR snap](https://github.com/canonical/openthread-border-router-snap/wiki/Commission-and-control-a-Matter-Thread-device-via-the-OTBR-Snap#install-and-configure-the-otbr-snap) and [form a Thread network](https://github.com/canonical/openthread-border-router-snap/wiki/Commission-and-control-a-Matter-Thread-device-via-the-OTBR-Snap#form-a-thread-network)
 
 #### 4. Pair the Matter Thread Lighting Device via Chip Tool on Machine B
 Follow
