@@ -59,6 +59,7 @@ git clone https://github.com/project-chip/connectedhomeip.git --depth=1
 cd connectedhomeip
 git checkout 6b01cb977127eb8547ce66d5b627061dc2dd6c90
 scripts/checkout_submodules.py --shallow --platform linux
+source scripts/activate.sh
 ```
 
 2. Build the lighting app:
