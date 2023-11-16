@@ -23,8 +23,7 @@ This guide will walk you through building, running, and controlling the [Matter 
 - OTBR SDK: [`thread-reference-20230119`](https://github.com/openthread/ot-br-posix/tree/thread-reference-20230119)
 (API version: [6](https://github.com/openthread/openthread/blob/thread-reference-20230119/src/lib/spinel/spinel.h#L380))
 
-- RCP firmware: [`00ac6cd`](https://github.com/openthread/ot-nrf528xx/tree/00ac6cd0137a4f09288b455bf8d7aa72d74062d1)
-with openthread submodule commit [`9af0bfa`](https://github.com/openthread/openthread/tree/9af0bfa60e373d81a5576b298d6664045870a375)
+- OTBR RCP firmware: [`00ac6cd`](https://github.com/openthread/ot-nrf528xx/tree/00ac6cd0137a4f09288b455bf8d7aa72d74062d1)
 (API version: [6](https://github.com/openthread/openthread/blob/9af0bfa60e373d81a5576b298d6664045870a375/src/lib/spinel/spinel.h#L420))
 
 
@@ -38,8 +37,15 @@ The lighting app communicates with OTBR agent via the dbus message bus. This is 
 Follow these steps to run OTBR agent:
 
 1. Install and configure OTBR snap by referring [here](https://github.com/canonical/openthread-border-router-snap#readme)
-2. Plug the nRF52840 dongle with the OTBR firmware. For details on setting up the OpenThread RCP, 
-please refer [here](https://github.com/canonical/openthread-border-router-snap/wiki/Setup-OpenThread-Border-Router-with-nRF52840-Dongle#build-and-flash-rcp-firmware-on-nrf52480-dongle).
+2. Plug the nRF52840 dongle with the OTBR RCP firmware.
+
+For details on setting up the OTBR RCP firmware, please refer this [link](https://github.com/canonical/openthread-border-router-snap/wiki/Setup-OpenThread-Border-Router-with-nRF52840-Dongle#build-and-flash-rcp-firmware-on-nrf52480-dongle). Please note that the link provided there does not specify the commit. In this guideline, we've chosen a specific commit of firmware that aligns with the OTBR — both using API version 6 listed in the [Versions Tested in This Guide](#versions-tested-in-this-guide) section. Therefore, please use the following commits instead:
+```
+git clone https://github.com/openthread/ot-nrf528xx.git
+cd ot-nrf528xx
+git checkout 00ac6cd0137a4f09288b455bf8d7aa72d74062d1
+```
+
 3. Start only the OTBR agent (the GUI is not required):
 ```bash
 sudo snap start openthread-border-router.otbr-agent
