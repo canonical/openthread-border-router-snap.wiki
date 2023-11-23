@@ -47,9 +47,9 @@ cd ot-nrf528xx
 git checkout 00ac6cd0137a4f09288b455bf8d7aa72d74062d1
 ```
 3. Plug the nRF52840 dongle into machine A, with the OTBR RCP firmware flashed
-4. Start only the OTBR agent (the GUI is not required):
+4. Start the OTBR services
 ```bash
-sudo snap start openthread-border-router.otbr-agent
+sudo snap start openthread-border-router
 ```
 
 For more details on running the snap and logging, refer [here](https://github.com/canonical/openthread-border-router-snap#run).
