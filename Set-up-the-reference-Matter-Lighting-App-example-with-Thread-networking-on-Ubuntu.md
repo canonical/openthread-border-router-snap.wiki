@@ -40,7 +40,7 @@ Follow these steps to run OTBR agent:
 
 Please note that the link provided there does not specify the exact commit for the RCP firmware. In this guide, we've chosen a specific compatible firmware commit for use with OTBR's version. For compatibility information, refer to the [Versions Tested in This Guide](#versions-tested-in-this-guide) section. 
 
-Therefore, please use the following compatible commits instead:
+Therefore, please use the following compatible commit instead:
 ```
 git clone https://github.com/openthread/ot-nrf528xx.git
 cd ot-nrf528xx
