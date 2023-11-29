@@ -62,7 +62,7 @@ To get started, follow these steps:
 
 1. Install the Matter SDK with a shallow clone for the Linux platform:
 ```bash
-git clone https://github.com/project-chip/connectedhomeip.git --depth=1
+git clone https://github.com/project-chip/connectedhomeip.git
 cd connectedhomeip
 git checkout 6b01cb977127eb8547ce66d5b627061dc2dd6c90
 scripts/checkout_submodules.py --shallow --platform linux
