@@ -1,7 +1,7 @@
 This guide will help you set up and configure OTBR with Nordic nRF52840 Dongle. 
 For additional information and troubleshooting, please refer to the provided references.
 
-Before proceeding with setting up OTBR (Openthread Brouder Router) on your machine with Nordic Semiconductor nRF52840 Dongle, which acts as a Radio Co-Processor (RCP), 
+Before proceeding with setting up OTBR (OpenThread Border Router) on your machine with Nordic Semiconductor nRF52840 Dongle, which acts as a Radio Co-Processor (RCP), 
 it is essential to build and flash the RCP firmware onto the dongle.  To do this, follow these steps:
 
 ### Build and flash RCP firmware on nRF52480 dongle:
