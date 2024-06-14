@@ -1,5 +1,9 @@
 Welcome to the openthread-border-router-snap wiki!
 
+This wiki contains specific documentations, mostly related to using the nRF52840 Dongle with OTBR and Matter. 
+
+For documentation on Matter on Ubuntu, **refer [here](https://canonical-matter.readthedocs-hosted.com/en/latest/)**.
+
 ### nRF52840
 - [Commission and control a Matter Thread device via the OTBR Snap](https://github.com/canonical/openthread-border-router-snap/wiki/Commission-and-control-a-Matter-Thread-device-via-the-OTBR-Snap) 
 - [Set up the reference Matter Lighting App on Nordic nRF52840 Dongle](https://github.com/canonical/openthread-border-router-snap/wiki/How-to-Set-Up-a-Matter-Thread-Lighting-Device-on-Nordic-nRF52840-Dongle)
