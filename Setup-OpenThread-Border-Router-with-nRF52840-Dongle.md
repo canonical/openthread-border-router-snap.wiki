@@ -1,16 +1,21 @@
-This guide will help you set up and configure OTBR with Nordic nRF52840 Dongle. 
-For additional information and troubleshooting, please refer to the provided references.
+This is a reference document for setting up and configuring OTBR (OpenThread Border Router) with Nordic nRF52840 Dongle. 
 
-Before proceeding with setting up OTBR (OpenThread Border Router) on your machine with Nordic Semiconductor nRF52840 Dongle, which acts as a Radio Co-Processor (RCP), 
-it is essential to build and flash the RCP firmware onto the dongle.  To do this, follow these steps:
+### Build and flash RCP firmware on nRF52480 dongle
 
-### Build and flash RCP firmware on nRF52480 dongle:
+In order for Nordic Semiconductor nRF52840 Dongle to act as the Radio Co-Processor (RCP), it needs to run the OT (OpenThread) RCP firmware. 
+Following the instructions [here](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/1.9.99-dev1/matter/openthread_rcp_nrf_dongle.html).
 
-Following the instructions [here](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/1.9.99-dev1/matter/openthread_rcp_nrf_dongle.html):
+Refer to [FAQ](#FAQ) for tips on a few common issues.
 
-#### Debugging tips 
+### Configure and run OTBR snap
 
-##### Finding the device name
+Now that the RCP firmware has successfully flashed, connect the dongle, then refer to
+[this guide](https://canonical-matter.readthedocs-hosted.com/en/latest/how-to/otbr-on-ubuntu/)
+to install the OTBR snap, configure, and run it.
+
+### FAQ
+
+##### Find the device name
 
 For flashing the firmware and using the RCP, you need to find the device name assigned to the dongle.
 
@@ -70,19 +75,6 @@ Expected: 0x02 Received: 0x7E
 
 Verify the environment as described [here](https://github.com/NordicSemiconductor/pc-ble-driver-py/issues/29#issuecomment-317967858), 
 or unplug the dongle from current USB port and plug it into another new USB port as documented [here](https://devzone.nordicsemi.com/f/nordic-q-a/82759/serial-dfu-is-failing-with-unexpected-executed-op_code).
-
-
-
-### Configure and run OTBR snap:
-
-Now that the RCP firmware has successfully flashed, it's time to configure and run the OTBR Snap. 
-Follow these steps in this [guide](./Commission-and-control-a-Matter-Thread-device-via-the-OTBR-Snap#install-and-configure-the-otbr-snap)
-to:
-
-1. Build, install, and configure the snap
-2. Connect the RCP dongle (A) to a USB port
-3. Start the OTBR snap
-
 
 
 
