@@ -3,7 +3,7 @@ This is a reference document for setting up and configuring OTBR (OpenThread Bor
 ### Build and flash RCP firmware on nRF52480 dongle
 
 In order for Nordic Semiconductor nRF52840 Dongle to act as the Radio Co-Processor (RCP), it needs to run the OT (OpenThread) RCP firmware. 
-Following the instructions [here](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/1.9.99-dev1/matter/openthread_rcp_nrf_dongle.html).
+Following the instructions [here](https://docs.nordicsemi.com/bundle/ncs-latest/page/matter/openthread_rcp_nrf_dongle.html).
 
 Refer to [FAQ](#FAQ) for tips on a few common issues.
 
